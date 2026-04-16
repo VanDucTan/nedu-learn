@@ -1,0 +1,65 @@
+// src/mocks/data/enrollments.ts
+import { MOCK_PERSONS } from './persons'
+
+export const MOCK_ENROLLMENTS: Record<string, object[]> = {
+  [MOCK_PERSONS[0].id]: [
+    {
+      enrollment_id: 'e1f2a3b4-c5d6-7890-efab-cd1234567890',
+      course_id: 'c1r2e3t4-r5e6-7890-cret-re1234567890',
+      course_title: 'Retreat Tĩnh Tâm & Lãnh Đạo Nội Tâm',
+      course_type: 'retreat',
+      instructor_name: 'Instructor 01',
+      progress_percent: 0,
+      status: 'active',
+      enrolled_at: '2026-03-20T00:00:00.000Z',
+      next_session: { start_at: '2026-05-22T00:00:00.000Z', title: '🌿 Retreat bắt đầu' },
+    },
+    {
+      enrollment_id: 'e2f3a4b5-c6d7-8901-efab-de2345678901',
+      course_id: 'c2o3h4o5-r6t7-8901-coho-rt2345678901',
+      course_title: 'Thiết Kế Bản Thân Toàn Diện',
+      course_type: 'cohort',
+      instructor_name: 'Instructor 02',
+      cohort_code: 'K12',
+      progress_percent: 72,
+      status: 'active',
+      enrolled_at: '2026-03-02T00:00:00.000Z',
+      recommendation_badge: 'Phù hợp',
+    },
+    {
+      enrollment_id: 'e3f4a5b6-c7d8-9012-efab-ef3456789012',
+      course_id: 'c1d2e3f4-a5b6-7890-cdef-ab1234567890',
+      course_title: 'Metacognition & Tư Duy Hệ Thống',
+      course_type: 'on_demand',
+      instructor_name: 'Instructor 03',
+      progress_percent: 35,
+      status: 'active',
+      enrolled_at: '2026-02-01T00:00:00.000Z',
+    },
+    {
+      enrollment_id: 'e4f5a6b7-c8d9-0123-efab-f04567890123',
+      course_id: 'c4o5a6c7-h8i9-0123-coac-hi4567890123',
+      course_title: 'Coaching Cá Nhân Hóa · Gói 6 Tháng',
+      course_type: 'coaching',
+      instructor_name: 'Instructor 01',
+      progress_percent: 33,
+      status: 'active',
+      enrolled_at: '2026-01-15T00:00:00.000Z',
+      next_session: { start_at: '2026-04-11T03:00:00.000Z', title: 'Buổi 4 · 1:1 Coaching' },
+    },
+  ],
+  [MOCK_PERSONS[1].id]: [
+    {
+      enrollment_id: 'e5f6a7b8-c9d0-1234-efab-015678901234',
+      course_id: 'c5o6m7p8-l9e0-1234-comp-le5678901234',
+      course_title: 'Khai Mở Tiềm Năng',
+      course_type: 'cohort',
+      instructor_name: 'Instructor 01',
+      cohort_code: 'K9',
+      progress_percent: 100,
+      status: 'completed',
+      enrolled_at: '2025-09-01T00:00:00.000Z',
+    },
+  ],
+  [MOCK_PERSONS[2].id]: [],
+}
